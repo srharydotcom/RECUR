@@ -1,0 +1,117 @@
+{
+  "Howland current-pump analysis": [
+    "lecture-slides/05_Operational Amplifiers.pdf#page=5",
+    "lecture-slides/05_Operational Amplifiers.pdf#page=13"
+  ],
+  "DC superposition with dependent sources": [
+    "lecture-slides/04_Circuit Theorems.pdf#page=9",
+    "lecture-slides/04_Circuit Theorems.pdf#page=15"
+  ],
+  "RLC complete natural response": [
+    "lecture-slides/09_Second-Order Circuits.pdf#page=3",
+    "lecture-slides/09_Second-Order Circuits.pdf#page=9",
+    "lecture-slides/09_Second-Order Circuits.pdf#page=11",
+    "lecture-slides/09_Second-Order Circuits.pdf#page=13"
+  ],
+  "DC Thevenin and Norton equivalents": [
+    "lecture-slides/04_Circuit Theorems.pdf#page=22",
+    "lecture-slides/04_Circuit Theorems.pdf#page=24",
+    "lecture-slides/04_Circuit Theorems.pdf#page=29"
+  ],
+  "Kirchhoff-law current and power calculations": [
+    "lecture-slides/01_Basic Circuit Principles.pdf#page=15",
+    "lecture-slides/02_Basic Circuit Laws.pdf#page=12"
+  ],
+  "DC and AC superposition across frequencies": [
+    "lecture-slides/04_Circuit Theorems.pdf#page=9"
+  ],
+  "Diode bias and small-signal response": [
+    "lecture-slides/06_Diodes.pdf#page=22",
+    "lecture-slides/06_Diodes.pdf#page=25"
+  ],
+  "Inductor switching instant and stored energy": [
+    "lecture-slides/07_Capacitors and Inductors.pdf#page=18",
+    "lecture-slides/08_First-Order Circuits.pdf#page=9"
+  ],
+  "Op-amp comparator transfer characteristic": [
+    "lecture-slides/05_Operational Amplifiers.pdf#page=6"
+  ],
+  "Frequency response, resonance and filter design": [],
+  "Storage-element current, voltage and energy": [
+    "lecture-slides/07_Capacitors and Inductors.pdf#page=7",
+    "lecture-slides/07_Capacitors and Inductors.pdf#page=18",
+    "lecture-slides/07_Capacitors and Inductors.pdf#page=26"
+  ],
+  "Single-frequency phasor circuit analysis": [],
+  "Resistor reduction and branch quantities": [
+    "lecture-slides/02_Basic Circuit Laws.pdf#page=20",
+    "lecture-slides/02_Basic Circuit Laws.pdf#page=32"
+  ],
+  "Equivalent capacitance and inductance": [
+    "lecture-slides/07_Capacitors and Inductors.pdf#page=14",
+    "lecture-slides/07_Capacitors and Inductors.pdf#page=22"
+  ],
+  "DC nodal analysis and supernodes": [
+    "lecture-slides/03_Methods of Analysis.pdf#page=4",
+    "lecture-slides/03_Methods of Analysis.pdf#page=11",
+    "lecture-slides/03_Methods of Analysis.pdf#page=29"
+  ],
+  "Switched first-order RC and RL response": [
+    "lecture-slides/08_First-Order Circuits.pdf#page=4",
+    "lecture-slides/08_First-Order Circuits.pdf#page=17",
+    "lecture-slides/08_First-Order Circuits.pdf#page=23",
+    "lecture-slides/08_First-Order Circuits.pdf#page=26"
+  ],
+  "Recover an equivalent from terminal measurements": [
+    "lecture-slides/04_Circuit Theorems.pdf#page=20",
+    "lecture-slides/04_Circuit Theorems.pdf#page=22"
+  ],
+  "Op-amp integrators and differentiators": [
+    "lecture-slides/07_Capacitors and Inductors.pdf#page=27",
+    "lecture-slides/07_Capacitors and Inductors.pdf#page=29"
+  ],
+  "RC-driven op-amp differential relation": [
+    "lecture-slides/05_Operational Amplifiers.pdf#page=13",
+    "lecture-slides/07_Capacitors and Inductors.pdf#page=7",
+    "lecture-slides/08_First-Order Circuits.pdf#page=29"
+  ],
+  "Ideal op-amp properties": [
+    "lecture-slides/05_Operational Amplifiers.pdf#page=5"
+  ],
+  "Linear op-amp gain, summing and difference design": [
+    "lecture-slides/05_Operational Amplifiers.pdf#page=5",
+    "lecture-slides/05_Operational Amplifiers.pdf#page=9",
+    "lecture-slides/05_Operational Amplifiers.pdf#page=17",
+    "lecture-slides/05_Operational Amplifiers.pdf#page=19"
+  ],
+  "AC Thevenin equivalent and impedance matching": [
+    "lecture-slides/04_Circuit Theorems.pdf#page=24"
+  ],
+  "DC mesh equations by inspection": [
+    "lecture-slides/03_Methods of Analysis.pdf#page=17",
+    "lecture-slides/03_Methods of Analysis.pdf#page=32"
+  ],
+  "RLC characteristic roots and damping design": [
+    "lecture-slides/09_Second-Order Circuits.pdf#page=5",
+    "lecture-slides/09_Second-Order Circuits.pdf#page=11"
+  ],
+  "Reconstruct a circuit from its equivalent": [
+    "lecture-slides/04_Circuit Theorems.pdf#page=16",
+    "lecture-slides/04_Circuit Theorems.pdf#page=22"
+  ],
+  "Analog-computer differential-equation synthesis": [
+    "lecture-slides/07_Capacitors and Inductors.pdf#page=32",
+    "lecture-slides/07_Capacitors and Inductors.pdf#page=34"
+  ],
+  "BJT bias, input resistance and amplifier design": [],
+  "Maximum DC load power and efficiency": [
+    "lecture-slides/04_Circuit Theorems.pdf#page=22",
+    "lecture-slides/01_Basic Circuit Principles.pdf#page=15"
+  ],
+  "Diode states and piecewise transfer curves": [
+    "lecture-slides/06_Diodes.pdf#page=9",
+    "lecture-slides/06_Diodes.pdf#page=14",
+    "lecture-slides/06_Diodes.pdf#page=20",
+    "lecture-slides/06_Diodes.pdf#page=21"
+  ]
+}

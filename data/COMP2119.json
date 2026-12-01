@@ -1,0 +1,1020 @@
+[
+  {
+    "id": "C001",
+    "date": "2015-12-21",
+    "file": "15A Dec 2119.pdf",
+    "question": "Q1(a)",
+    "page": 2,
+    "method": "Recurrences",
+    "task": "Solve the three recurrences",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf"
+    ]
+  },
+  {
+    "id": "C002",
+    "date": "2015-12-21",
+    "file": "15A Dec 2119.pdf",
+    "question": "Q1(b)",
+    "page": 3,
+    "method": "Asymptotic analysis",
+    "task": "Evaluate asymptotic statements",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C003",
+    "date": "2015-12-21",
+    "file": "15A Dec 2119.pdf",
+    "question": "Q2",
+    "page": 4,
+    "method": "Search strategies and bounds",
+    "task": "Critical-height testing with many or two eggs",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 6 - Searching.pdf",
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C004",
+    "date": "2015-12-21",
+    "file": "15A Dec 2119.pdf",
+    "question": "Q3(a)",
+    "page": 6,
+    "method": "Hashing",
+    "task": "Memory and unsuccessful probes",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 4 - Hashing (1).pdf"
+    ]
+  },
+  {
+    "id": "C005",
+    "date": "2015-12-21",
+    "file": "15A Dec 2119.pdf",
+    "question": "Q3(b)",
+    "page": 7,
+    "method": "Choosing data structures",
+    "task": "Static and dynamic dictionary requirements",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 3 - Basic Data Structures [v2].pdf",
+      "lecture-slides/Chapter 4 - Hashing (1).pdf",
+      "lecture-slides/Chapter 8 - Balanced Trees.pdf"
+    ]
+  },
+  {
+    "id": "C006",
+    "date": "2015-12-21",
+    "file": "15A Dec 2119.pdf",
+    "question": "Q4",
+    "page": 8,
+    "method": "Tree recursion",
+    "task": "Root-to-leaf and general maximum-weight paths",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf",
+      "lecture-slides/Chapter 5 - Tree.pdf"
+    ]
+  },
+  {
+    "id": "C007",
+    "date": "2015-12-21",
+    "file": "15A Dec 2119.pdf",
+    "question": "Q5",
+    "page": 10,
+    "method": "AVL trees",
+    "task": "Height proof, insertion and repair",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 8 - Balanced Trees.pdf"
+    ]
+  },
+  {
+    "id": "C008",
+    "date": "2015-12-21",
+    "file": "15A Dec 2119.pdf",
+    "question": "Q6(a)",
+    "page": 12,
+    "method": "Sorting under constraints",
+    "task": "Parallel sorting",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf",
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C009",
+    "date": "2015-12-21",
+    "file": "15A Dec 2119.pdf",
+    "question": "Q6(b)",
+    "page": 13,
+    "method": "Linked-list sorting",
+    "task": "Sort an unknown-length linked list",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 3 - Basic Data Structures [v2].pdf",
+      "lecture-slides/Chapter 9 - Sorting I.pdf",
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C010",
+    "date": "2015-12-21",
+    "file": "15A Dec 2119.pdf",
+    "question": "Q6(c)",
+    "page": 14,
+    "method": "Integer sorting",
+    "task": "Deduplicate bounded integers",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C011",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q1(a)",
+    "page": 2,
+    "method": "Asymptotic analysis",
+    "task": "Prove or refute growth claims",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C012",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q1(b)",
+    "page": 2,
+    "method": "Tree traversal",
+    "task": "Custom traversal and reconstruction uniqueness",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 5 - Tree.pdf"
+    ]
+  },
+  {
+    "id": "C013",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q1(c)",
+    "page": 2,
+    "method": "Huffman coding",
+    "task": "Uniqueness and optimality of codes",
+    "status": "Not started",
+    "lecture_references": []
+  },
+  {
+    "id": "C014",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q2(a)",
+    "page": 3,
+    "method": "AVL trees",
+    "task": "Insertion and deletion traces",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 8 - Balanced Trees.pdf"
+    ]
+  },
+  {
+    "id": "C015",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q2(b)",
+    "page": 3,
+    "method": "Heaps",
+    "task": "Build, insert and delete",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf"
+    ]
+  },
+  {
+    "id": "C016",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q2(c)",
+    "page": 3,
+    "method": "Search strategies and bounds",
+    "task": "Integer square root",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 6 - Searching.pdf",
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C017",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q2(d)",
+    "page": 3,
+    "method": "Array partitioning",
+    "task": "Prime-first partition with constant extra space",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf"
+    ]
+  },
+  {
+    "id": "C018",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q3(a)",
+    "page": 3,
+    "method": "Integer sorting",
+    "task": "Radix-sort passes",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C019",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q3(b-c)",
+    "page": 3,
+    "method": "Few-distinct-key problems",
+    "task": "Frequency queries, sorting and lower bounds",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 4 - Hashing (1).pdf",
+      "lecture-slides/Chapter 9 - Sorting I.pdf",
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C020",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q4(a)",
+    "page": 4,
+    "method": "Hashing",
+    "task": "Three probing strategies",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 4 - Hashing (1).pdf"
+    ]
+  },
+  {
+    "id": "C021",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q4(b)",
+    "page": 4,
+    "method": "Graph queries",
+    "task": "Paths of length at most two",
+    "status": "Not started",
+    "lecture_references": []
+  },
+  {
+    "id": "C022",
+    "date": "2016-12-09",
+    "file": "16A Dec 2119.pdf",
+    "question": "Q4(c)",
+    "page": 4,
+    "method": "Range queries",
+    "task": "Range-sum preprocessing and restricted endpoints",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 5 - Tree.pdf",
+      "lecture-slides/Chapter 8 - Balanced Trees.pdf"
+    ]
+  },
+  {
+    "id": "C023",
+    "date": "2017-12-13",
+    "file": "17A Dec 2119.pdf",
+    "question": "Q1",
+    "page": 2,
+    "method": "Asymptotic analysis",
+    "task": "Polynomial bounds and closure",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C024",
+    "date": "2017-12-13",
+    "file": "17A Dec 2119.pdf",
+    "question": "Q2",
+    "page": 2,
+    "method": "Recurrences",
+    "task": "Four recurrence families",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf"
+    ]
+  },
+  {
+    "id": "C025",
+    "date": "2017-12-13",
+    "file": "17A Dec 2119.pdf",
+    "question": "Q3",
+    "page": 2,
+    "method": "Search strategies and bounds",
+    "task": "Pooled wine testing and case analysis",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 6 - Searching.pdf",
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C026",
+    "date": "2017-12-13",
+    "file": "17A Dec 2119.pdf",
+    "question": "Q4",
+    "page": 2,
+    "method": "Heaps",
+    "task": "BuildHeap trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf"
+    ]
+  },
+  {
+    "id": "C027",
+    "date": "2017-12-13",
+    "file": "17A Dec 2119.pdf",
+    "question": "Q5",
+    "page": 2,
+    "method": "Tree recursion",
+    "task": "All-node heights in child-sibling representation",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf",
+      "lecture-slides/Chapter 5 - Tree.pdf"
+    ]
+  },
+  {
+    "id": "C028",
+    "date": "2017-12-13",
+    "file": "17A Dec 2119.pdf",
+    "question": "Q6",
+    "page": 2,
+    "method": "AVL trees",
+    "task": "Insertion sequence",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 8 - Balanced Trees.pdf"
+    ]
+  },
+  {
+    "id": "C029",
+    "date": "2017-12-13",
+    "file": "17A Dec 2119.pdf",
+    "question": "Q7(a)",
+    "page": 3,
+    "method": "Hashing",
+    "task": "Load factor, memory and probes",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 4 - Hashing (1).pdf"
+    ]
+  },
+  {
+    "id": "C030",
+    "date": "2017-12-13",
+    "file": "17A Dec 2119.pdf",
+    "question": "Q7(b-d)",
+    "page": 3,
+    "method": "Signature files",
+    "task": "False positives and space tradeoffs",
+    "status": "Not started",
+    "lecture_references": []
+  },
+  {
+    "id": "C031",
+    "date": "2017-12-13",
+    "file": "17A Dec 2119.pdf",
+    "question": "Q8",
+    "page": 3,
+    "method": "Graph queries",
+    "task": "Two-hop reachability and mutual-neighbor recommendations",
+    "status": "Not started",
+    "lecture_references": []
+  },
+  {
+    "id": "C032",
+    "date": "2018-12-10",
+    "file": "18A Dec 2119.pdf",
+    "question": "Q1(a)",
+    "page": 2,
+    "method": "Recurrences",
+    "task": "Four recurrence relations",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf"
+    ]
+  },
+  {
+    "id": "C033",
+    "date": "2018-12-10",
+    "file": "18A Dec 2119.pdf",
+    "question": "Q1(b)",
+    "page": 3,
+    "method": "Asymptotic analysis",
+    "task": "Four growth comparisons",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C034",
+    "date": "2018-12-10",
+    "file": "18A Dec 2119.pdf",
+    "question": "Q2",
+    "page": 4,
+    "method": "Search strategies and bounds",
+    "task": "Pooled virus testing with group-size constraints",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 6 - Searching.pdf",
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C035",
+    "date": "2018-12-10",
+    "file": "18A Dec 2119.pdf",
+    "question": "Q3",
+    "page": 6,
+    "method": "Choosing data structures",
+    "task": "Dictionary time and memory requirements",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 3 - Basic Data Structures [v2].pdf",
+      "lecture-slides/Chapter 4 - Hashing (1).pdf",
+      "lecture-slides/Chapter 8 - Balanced Trees.pdf"
+    ]
+  },
+  {
+    "id": "C036",
+    "date": "2018-12-10",
+    "file": "18A Dec 2119.pdf",
+    "question": "Q4",
+    "page": 8,
+    "method": "AVL trees",
+    "task": "Height proof and insertion repair",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 8 - Balanced Trees.pdf"
+    ]
+  },
+  {
+    "id": "C037",
+    "date": "2018-12-10",
+    "file": "18A Dec 2119.pdf",
+    "question": "Q5(a)",
+    "page": 10,
+    "method": "Sorting under constraints",
+    "task": "Classify sorting algorithms",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf",
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C038",
+    "date": "2018-12-10",
+    "file": "18A Dec 2119.pdf",
+    "question": "Q5(b)",
+    "page": 11,
+    "method": "Linked-list sorting",
+    "task": "Merge and sort prefixes of an unknown-length list",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 3 - Basic Data Structures [v2].pdf",
+      "lecture-slides/Chapter 9 - Sorting I.pdf",
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C039",
+    "date": "2018-12-10",
+    "file": "18A Dec 2119.pdf",
+    "question": "Q5(c)",
+    "page": 13,
+    "method": "Sorting under constraints",
+    "task": "In-place worst-case array sorting",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf",
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C040",
+    "date": "2019-12-16",
+    "file": "19A Dec 2119.pdf",
+    "question": "Q1(a)",
+    "page": 2,
+    "method": "Recurrences",
+    "task": "Four recurrence relations",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf"
+    ]
+  },
+  {
+    "id": "C041",
+    "date": "2019-12-16",
+    "file": "19A Dec 2119.pdf",
+    "question": "Q1(b)",
+    "page": 3,
+    "method": "Asymptotic analysis",
+    "task": "Four growth comparisons",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C042",
+    "date": "2019-12-16",
+    "file": "19A Dec 2119.pdf",
+    "question": "Q2",
+    "page": 4,
+    "method": "Choosing data structures",
+    "task": "Dictionary, priority and bounded-key requirements",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 3 - Basic Data Structures [v2].pdf",
+      "lecture-slides/Chapter 4 - Hashing (1).pdf",
+      "lecture-slides/Chapter 8 - Balanced Trees.pdf"
+    ]
+  },
+  {
+    "id": "C043",
+    "date": "2019-12-16",
+    "file": "19A Dec 2119.pdf",
+    "question": "Q3(a-c)",
+    "page": 6,
+    "method": "AVL trees",
+    "task": "BST/AVL properties and generalized balance",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 8 - Balanced Trees.pdf"
+    ]
+  },
+  {
+    "id": "C044",
+    "date": "2019-12-16",
+    "file": "19A Dec 2119.pdf",
+    "question": "Q3(d)",
+    "page": 7,
+    "method": "Tree recursion",
+    "task": "Verify BST and AVL properties",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf",
+      "lecture-slides/Chapter 5 - Tree.pdf"
+    ]
+  },
+  {
+    "id": "C045",
+    "date": "2019-12-16",
+    "file": "19A Dec 2119.pdf",
+    "question": "Q4(a)",
+    "page": 8,
+    "method": "Sorting under constraints",
+    "task": "In-place worst-case array sorting",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf",
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C046",
+    "date": "2019-12-16",
+    "file": "19A Dec 2119.pdf",
+    "question": "Q4(b)",
+    "page": 8,
+    "method": "Linked-list sorting",
+    "task": "Minimize auxiliary space",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 3 - Basic Data Structures [v2].pdf",
+      "lecture-slides/Chapter 9 - Sorting I.pdf",
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C047",
+    "date": "2019-12-16",
+    "file": "19A Dec 2119.pdf",
+    "question": "Q4(c-d)",
+    "page": 9,
+    "method": "Integer sorting",
+    "task": "Bounded-key deduplication and sorting",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C048",
+    "date": "2019-12-16",
+    "file": "19A Dec 2119.pdf",
+    "question": "Q4(e)",
+    "page": 10,
+    "method": "Nearly sorted arrays",
+    "task": "Exploit bounded displacement",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf"
+    ]
+  },
+  {
+    "id": "C049",
+    "date": "2019-12-16",
+    "file": "19A Dec 2119.pdf",
+    "question": "Q5",
+    "page": 11,
+    "method": "Nearly sorted arrays",
+    "task": "Wrapped heap representation and in-place sorting",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf"
+    ]
+  },
+  {
+    "id": "C050",
+    "date": "2020-05-28",
+    "file": "COMP2119_2C_2019.pdf",
+    "question": "Q1",
+    "page": 2,
+    "method": "Asymptotic analysis",
+    "task": "Proofs and true/false statements",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C051",
+    "date": "2020-05-28",
+    "file": "COMP2119_2C_2019.pdf",
+    "question": "Q2",
+    "page": 2,
+    "method": "Hashing",
+    "task": "Probing traces and full-cycle constraints",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 4 - Hashing (1).pdf"
+    ]
+  },
+  {
+    "id": "C052",
+    "date": "2020-05-28",
+    "file": "COMP2119_2C_2019.pdf",
+    "question": "Q3(a)",
+    "page": 2,
+    "method": "Tree traversal",
+    "task": "DFS versus preorder",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 5 - Tree.pdf"
+    ]
+  },
+  {
+    "id": "C053",
+    "date": "2020-05-28",
+    "file": "COMP2119_2C_2019.pdf",
+    "question": "Q3(b-c)",
+    "page": 2,
+    "method": "Heaps",
+    "task": "Construct heap/AVL examples and analyze alternate-heaps",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf"
+    ]
+  },
+  {
+    "id": "C054",
+    "date": "2020-05-28",
+    "file": "COMP2119_2C_2019.pdf",
+    "question": "Q4(a)",
+    "page": 3,
+    "method": "Array partitioning",
+    "task": "Three-way partition",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf"
+    ]
+  },
+  {
+    "id": "C055",
+    "date": "2020-05-28",
+    "file": "COMP2119_2C_2019.pdf",
+    "question": "Q4(b)",
+    "page": 3,
+    "method": "Search strategies and bounds",
+    "task": "Decision-tree lower bound for a two-index query",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 6 - Searching.pdf",
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C056",
+    "date": "2020-05-28",
+    "file": "COMP2119_2C_2019.pdf",
+    "question": "Q5",
+    "page": 3,
+    "method": "Search strategies and bounds",
+    "task": "Find the leftmost matching sorted-array element",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 6 - Searching.pdf",
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C057",
+    "date": "2020-05-28",
+    "file": "COMP2119_2C_2019.pdf",
+    "question": "Q6",
+    "page": 4,
+    "method": "Spatial search trees",
+    "task": "Build, search, insert and geometric range queries",
+    "status": "Not started",
+    "lecture_references": []
+  },
+  {
+    "id": "C058",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q1(a)",
+    "page": 2,
+    "method": "Recurrences",
+    "task": "Four recurrence relations",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf"
+    ]
+  },
+  {
+    "id": "C059",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q1(b)",
+    "page": 3,
+    "method": "Asymptotic analysis",
+    "task": "Four growth comparisons",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C060",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q2",
+    "page": 4,
+    "method": "Choosing data structures",
+    "task": "Dictionary constraints and bounded-key range output",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 3 - Basic Data Structures [v2].pdf",
+      "lecture-slides/Chapter 4 - Hashing (1).pdf",
+      "lecture-slides/Chapter 8 - Balanced Trees.pdf"
+    ]
+  },
+  {
+    "id": "C061",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q3(a)",
+    "page": 6,
+    "method": "Tree recursion",
+    "task": "Sum keys in a tree",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf",
+      "lecture-slides/Chapter 5 - Tree.pdf"
+    ]
+  },
+  {
+    "id": "C062",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q3(b-c)",
+    "page": 7,
+    "method": "Range queries",
+    "task": "Range sums and last-inorder maximum",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 5 - Tree.pdf",
+      "lecture-slides/Chapter 8 - Balanced Trees.pdf"
+    ]
+  },
+  {
+    "id": "C063",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q3(d)",
+    "page": 8,
+    "method": "Tree recursion",
+    "task": "Transform BST keys while preserving order",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf",
+      "lecture-slides/Chapter 5 - Tree.pdf"
+    ]
+  },
+  {
+    "id": "C064",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q4(a)",
+    "page": 9,
+    "method": "Sorting under constraints",
+    "task": "Practical in-place array sorting",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf",
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C065",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q4(b)",
+    "page": 9,
+    "method": "Linked-list sorting",
+    "task": "Time and space tradeoffs",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 3 - Basic Data Structures [v2].pdf",
+      "lecture-slides/Chapter 9 - Sorting I.pdf",
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C066",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q4(c-d)",
+    "page": 10,
+    "method": "Integer sorting",
+    "task": "Bounded-integer sorting in two key-range regimes",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C067",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q4(e)",
+    "page": 11,
+    "method": "Few-distinct-key problems",
+    "task": "Sort with unknown number of distinct keys",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 4 - Hashing (1).pdf",
+      "lecture-slides/Chapter 9 - Sorting I.pdf",
+      "lecture-slides/Chapter 10 - Sorting II.pdf"
+    ]
+  },
+  {
+    "id": "C068",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q4(f)",
+    "page": 11,
+    "method": "Nearly sorted arrays",
+    "task": "Minimize space for bounded displacement",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf"
+    ]
+  },
+  {
+    "id": "C069",
+    "date": "2020-12-14",
+    "file": "20A Dec 2119.pdf",
+    "question": "Q5",
+    "page": 12,
+    "method": "Recurrences",
+    "task": "Moving Stones strategy, bounds and closed form",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf"
+    ]
+  },
+  {
+    "id": "C070",
+    "date": "2022-05-10",
+    "file": "COMP2119_2C_2021.pdf",
+    "question": "Q1",
+    "page": 2,
+    "method": "Frequency and set problems",
+    "task": "Array intersection and most frequent value",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 4 - Hashing (1).pdf"
+    ]
+  },
+  {
+    "id": "C071",
+    "date": "2022-05-10",
+    "file": "COMP2119_2C_2021.pdf",
+    "question": "Q2",
+    "page": 2,
+    "method": "Heaps",
+    "task": "Build maxheap and insert",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 9 - Sorting I.pdf"
+    ]
+  },
+  {
+    "id": "C072",
+    "date": "2022-05-10",
+    "file": "COMP2119_2C_2021.pdf",
+    "question": "Q3",
+    "page": 3,
+    "method": "Tree recursion",
+    "task": "Find greatest subtree-height imbalance",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 1 - Recursion.pdf",
+      "lecture-slides/Chapter 5 - Tree.pdf"
+    ]
+  },
+  {
+    "id": "C073",
+    "date": "2022-05-10",
+    "file": "COMP2119_2C_2021.pdf",
+    "question": "Q4",
+    "page": 4,
+    "method": "Tree ancestry",
+    "task": "Organization hierarchy and common-superior queries",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 5 - Tree.pdf"
+    ]
+  },
+  {
+    "id": "C074",
+    "date": "2022-05-10",
+    "file": "COMP2119_2C_2021.pdf",
+    "question": "Q5",
+    "page": 5,
+    "method": "Array optimization",
+    "task": "Maximum profit with chronological buy/sell order",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C075",
+    "date": "2022-05-10",
+    "file": "COMP2119_2C_2021.pdf",
+    "question": "Q6",
+    "page": 5,
+    "method": "Asymptotic analysis",
+    "task": "Growth expressions and proof",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  },
+  {
+    "id": "C076",
+    "date": "2022-05-10",
+    "file": "COMP2119_2C_2021.pdf",
+    "question": "Q7",
+    "page": 5,
+    "method": "Search strategies and bounds",
+    "task": "Binary-search decision tree and expected comparisons",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/Chapter 6 - Searching.pdf",
+      "lecture-slides/Chapter 2 - Algorithms.pdf"
+    ]
+  }
+]

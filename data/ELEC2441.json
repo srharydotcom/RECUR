@@ -1,0 +1,1343 @@
+[
+  {
+    "id": "E001",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q1(a)",
+    "page": 2,
+    "method": "CPU components and digital logic",
+    "task": "Five core computer components",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E002",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q1(b)",
+    "page": 2,
+    "method": "CPU performance comparisons",
+    "task": "Compare CPU execution times",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E003",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q1(c)",
+    "page": 2,
+    "method": "Power and technology limits",
+    "task": "Power-wall response and implications",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf",
+      "lecture-slides/2441-LT8_Multiproc_GPU_Comp_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E004",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q2(a)",
+    "page": 2,
+    "method": "DMA and bus arbitration",
+    "task": "Tri-state bus enables and contention",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E005",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q2(b)",
+    "page": 3,
+    "method": "68HC11 bus-cycle tracing",
+    "task": "ADDB and STAB bus trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E006",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q2(c)",
+    "page": 3,
+    "method": "Memory maps and address decoding",
+    "task": "RAM, I/O and ROM map",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E007",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q2(d)",
+    "page": 3,
+    "method": "68HC11 execution and stored programs",
+    "task": "Program trace and stored-program concept",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E008",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q3(a)",
+    "page": 4,
+    "method": "ARM addressing modes",
+    "task": "Identify addressing modes",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E009",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q3(b)",
+    "page": 4,
+    "method": "ARM loop translation",
+    "task": "Translate and modify array-search loop",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E010",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q3(c)",
+    "page": 5,
+    "method": "ARM iterative procedures and tracing",
+    "task": "Fibonacci procedure and register trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E011",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q4(a)",
+    "page": 7,
+    "method": "ARM datapaths and processor features",
+    "task": "Barrel shifter, incrementer and register bank",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E012",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q4(b-c)",
+    "page": 7,
+    "method": "Pipeline latency and throughput",
+    "task": "Three-stage pipeline and comparison with five stages",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E013",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q5(a)",
+    "page": 7,
+    "method": "I/O programming and interrupt routines",
+    "task": "Interpret interrupt routine register roles",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf",
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E014",
+    "date": "2016-05-12",
+    "file": "2016--2.pdf",
+    "question": "Q5(b-c)",
+    "page": 8,
+    "method": "Cache stalls and speedup",
+    "task": "Perfect cache speedup and improved base CPI",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT7_Memory_Hierarchy_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E015",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q1(a-b)",
+    "page": 3,
+    "method": "CPU components and digital logic",
+    "task": "ALU operation and 68HC11 condition register",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E016",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q1(c)",
+    "page": 3,
+    "method": "68HC11 bus-cycle tracing",
+    "task": "ADDA and STAA bus trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E017",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q1(d)",
+    "page": 4,
+    "method": "Memory maps and address decoding",
+    "task": "Decode addresses across memory chips",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E018",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q2(a)",
+    "page": 5,
+    "method": "ARM datapaths and processor features",
+    "task": "ARM11 processor features",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E019",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q2(b-c)",
+    "page": 5,
+    "method": "Pipeline latency and throughput",
+    "task": "Eight-stage timing and performance argument",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E020",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q3(a)",
+    "page": 6,
+    "method": "ARM addressing modes",
+    "task": "Identify addressing modes",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E021",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q3(b)",
+    "page": 6,
+    "method": "ARM loop translation",
+    "task": "Translate and modify array-search loop",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E022",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q3(c)",
+    "page": 6,
+    "method": "ARM iterative procedures and tracing",
+    "task": "Vector dot product and register trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E023",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q4(a)",
+    "page": 8,
+    "method": "I/O programming and interrupt routines",
+    "task": "SoC interrupt-driven transfer",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf",
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E024",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q4(b)",
+    "page": 9,
+    "method": "I/O programming and interrupt routines",
+    "task": "Identify another transfer delay and mitigation",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf",
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E025",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q4(c)",
+    "page": 9,
+    "method": "Cache stalls and speedup",
+    "task": "Perfect-cache speedup",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT7_Memory_Hierarchy_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E026",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q5(a-b)",
+    "page": 10,
+    "method": "CPU performance comparisons",
+    "task": "Response time, throughput and CPU comparison",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E027",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q5(c)",
+    "page": 10,
+    "method": "RISC and CISC comparisons",
+    "task": "Assess a RISC/CISC performance claim",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf",
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E028",
+    "date": "2016-12-19",
+    "file": "2016.pdf",
+    "question": "Q5(d)",
+    "page": 10,
+    "method": "Power and technology limits",
+    "task": "Dynamic-power scaling",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf",
+      "lecture-slides/2441-LT8_Multiproc_GPU_Comp_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E029",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q1(a-b)",
+    "page": 3,
+    "method": "Pipeline latency and throughput",
+    "task": "ARM9 stages, latency and throughput",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E030",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q1(c)",
+    "page": 3,
+    "method": "ARM datapaths and processor features",
+    "task": "ARM9 datapath",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E031",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q2(a)",
+    "page": 4,
+    "method": "Memory maps and address decoding",
+    "task": "RAM, I/O and ROM map",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E032",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q2(b)",
+    "page": 4,
+    "method": "CPU components and digital logic",
+    "task": "Key CPU components",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E033",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q2(c)",
+    "page": 4,
+    "method": "68HC11 bus-cycle tracing",
+    "task": "LDX and STX bus trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E034",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q2(d)",
+    "page": 5,
+    "method": "CPU components and digital logic",
+    "task": "Shift-register operation",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E035",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q3(a)",
+    "page": 6,
+    "method": "ARM addressing modes",
+    "task": "Identify addressing modes",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E036",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q3(b)",
+    "page": 6,
+    "method": "ARM loop translation",
+    "task": "Translate and modify array-search loop",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E037",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q3(c)",
+    "page": 6,
+    "method": "ARM iterative procedures and tracing",
+    "task": "Fibonacci procedure and register trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E038",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q4(a)",
+    "page": 8,
+    "method": "CPU performance comparisons",
+    "task": "CPU execution-time comparison",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E039",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q4(b)",
+    "page": 8,
+    "method": "Power and technology limits",
+    "task": "Power wall and design response",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf",
+      "lecture-slides/2441-LT8_Multiproc_GPU_Comp_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E040",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q4(c)",
+    "page": 8,
+    "method": "RISC and CISC comparisons",
+    "task": "Assess a RISC/CISC performance claim",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf",
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E041",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q5(a)",
+    "page": 9,
+    "method": "I/O programming and interrupt routines",
+    "task": "Wearable SoC interrupt-driven transfer",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf",
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E042",
+    "date": "2017-12-13",
+    "file": "2017.pdf",
+    "question": "Q5(b-c)",
+    "page": 10,
+    "method": "Cache stalls and speedup",
+    "task": "Separate miss penalties and changed base CPI",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT7_Memory_Hierarchy_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E043",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q1(a)",
+    "page": 3,
+    "method": "Power and technology limits",
+    "task": "Power wall and design response",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf",
+      "lecture-slides/2441-LT8_Multiproc_GPU_Comp_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E044",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q1(b)",
+    "page": 3,
+    "method": "CPU components and digital logic",
+    "task": "Five computer components",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E045",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q1(c)",
+    "page": 3,
+    "method": "CPU performance comparisons",
+    "task": "CPU execution-time comparison",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E046",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q2(a)",
+    "page": 4,
+    "method": "ARM addressing modes",
+    "task": "Identify addressing modes",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E047",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q2(b-c)",
+    "page": 4,
+    "method": "ARM iterative procedures and tracing",
+    "task": "Generate factorial table and implement lookup",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E048",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q3(a-b)",
+    "page": 6,
+    "method": "I/O programming and interrupt routines",
+    "task": "Port sensor input to ARM and interpret ISR",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf",
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E049",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q3(c-d)",
+    "page": 7,
+    "method": "DMA and bus arbitration",
+    "task": "Batch transfers and bus arbitration",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E050",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q4(a)",
+    "page": 8,
+    "method": "68HC11 bus-cycle tracing",
+    "task": "Arithmetic and store bus trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E051",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q4(b)",
+    "page": 8,
+    "method": "68HC11 execution and stored programs",
+    "task": "Stored-program trace and performance implication",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E052",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q4(c)",
+    "page": 9,
+    "method": "CPU components and digital logic",
+    "task": "Four-bit register operation",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E053",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q4(d)",
+    "page": 9,
+    "method": "Memory maps and address decoding",
+    "task": "RAM, I/O and ROM map",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E054",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q5(a,c)",
+    "page": 10,
+    "method": "Pipeline latency and throughput",
+    "task": "Three-stage pipeline and deeper-pipeline argument",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E055",
+    "date": "2018-12-21",
+    "file": "2018.pdf",
+    "question": "Q5(b)",
+    "page": 10,
+    "method": "ARM datapaths and processor features",
+    "task": "ARM7 datapath components",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E056",
+    "date": "2019-12-17",
+    "file": "2019.pdf",
+    "question": "Q1(a)",
+    "page": 3,
+    "method": "Memory maps and address decoding",
+    "task": "RAM, I/O and ROM map",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E057",
+    "date": "2019-12-17",
+    "file": "2019.pdf",
+    "question": "Q1(b)",
+    "page": 3,
+    "method": "CPU performance comparisons",
+    "task": "CPU execution-time comparison",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E058",
+    "date": "2019-12-17",
+    "file": "2019.pdf",
+    "question": "Q1(c)",
+    "page": 3,
+    "method": "68HC11 bus-cycle tracing",
+    "task": "LDX and STX bus trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E059",
+    "date": "2019-12-17",
+    "file": "2019.pdf",
+    "question": "Q2(a)",
+    "page": 4,
+    "method": "Pipeline latency and throughput",
+    "task": "Correct a latency/throughput claim",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E060",
+    "date": "2019-12-17",
+    "file": "2019.pdf",
+    "question": "Q2(b)",
+    "page": 4,
+    "method": "ARM loop translation",
+    "task": "Translate and modify array-search loop",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E061",
+    "date": "2019-12-17",
+    "file": "2019.pdf",
+    "question": "Q2(c)",
+    "page": 4,
+    "method": "ARM iterative procedures and tracing",
+    "task": "Fibonacci procedure and register trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E062",
+    "date": "2019-12-17",
+    "file": "2019.pdf",
+    "question": "Q3(a)",
+    "page": 6,
+    "method": "RISC and CISC comparisons",
+    "task": "Assess instruction-count performance argument",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf",
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E063",
+    "date": "2019-12-17",
+    "file": "2019.pdf",
+    "question": "Q3(b)",
+    "page": 6,
+    "method": "Parallel systems and application design",
+    "task": "Compare parallel, distributed and cloud designs",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT8_Multiproc_GPU_Comp_2026-27.pdf",
+      "lecture-slides/2441-LT9_AIoT_SmartApp_2025-26_Upd.pdf"
+    ]
+  },
+  {
+    "id": "E064",
+    "date": "2020-12-16",
+    "file": "2020--2.pdf",
+    "question": "Q1(a)",
+    "page": 3,
+    "method": "ARM addressing modes",
+    "task": "Identify addressing modes",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E065",
+    "date": "2020-12-16",
+    "file": "2020--2.pdf",
+    "question": "Q1(b-c)",
+    "page": 3,
+    "method": "ARM iterative procedures and tracing",
+    "task": "Pascal triangle generation and row sums",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E066",
+    "date": "2020-12-16",
+    "file": "2020--2.pdf",
+    "question": "Q2(a)",
+    "page": 5,
+    "method": "I/O programming and interrupt routines",
+    "task": "Port sensor input code to ARM",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf",
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E067",
+    "date": "2020-12-16",
+    "file": "2020--2.pdf",
+    "question": "Q2(b)",
+    "page": 5,
+    "method": "CPU performance comparisons",
+    "task": "Compare controllers with different time units",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E068",
+    "date": "2020-12-16",
+    "file": "2020--2.pdf",
+    "question": "Q2(c)",
+    "page": 5,
+    "method": "Memory maps and address decoding",
+    "task": "GPU-related memory map",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E069",
+    "date": "2020-12-16",
+    "file": "2020--2.pdf",
+    "question": "Q2(d)",
+    "page": 6,
+    "method": "68HC11 bus-cycle tracing",
+    "task": "Arithmetic, shift and store bus trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E070",
+    "date": "2020-12-16",
+    "file": "2020--2.pdf",
+    "question": "Q3",
+    "page": 7,
+    "method": "Parallel systems and application design",
+    "task": "Smart-building analytics system design",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT8_Multiproc_GPU_Comp_2026-27.pdf",
+      "lecture-slides/2441-LT9_AIoT_SmartApp_2025-26_Upd.pdf"
+    ]
+  },
+  {
+    "id": "E071",
+    "date": "2021-12-18",
+    "file": "2021.pdf",
+    "question": "Q1(a)",
+    "page": 3,
+    "method": "68HC11 execution and stored programs",
+    "task": "68HC11 final CPU state",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E072",
+    "date": "2021-12-18",
+    "file": "2021.pdf",
+    "question": "Q1(b-c)",
+    "page": 3,
+    "method": "Pipeline latency and throughput",
+    "task": "Five-stage diagram and eight-stage timing claim",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E073",
+    "date": "2021-12-18",
+    "file": "2021.pdf",
+    "question": "Q1(d)",
+    "page": 3,
+    "method": "CPU performance comparisons",
+    "task": "Compare three implementations",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E074",
+    "date": "2021-12-18",
+    "file": "2021.pdf",
+    "question": "Q2(a)",
+    "page": 4,
+    "method": "ARM addressing modes",
+    "task": "Identify addressing modes",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E075",
+    "date": "2021-12-18",
+    "file": "2021.pdf",
+    "question": "Q2(b)",
+    "page": 4,
+    "method": "ARM loop translation",
+    "task": "Translate and modify array-search loop",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E076",
+    "date": "2021-12-18",
+    "file": "2021.pdf",
+    "question": "Q2(c)",
+    "page": 4,
+    "method": "ARM iterative procedures and tracing",
+    "task": "Fibonacci procedure and register trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E077",
+    "date": "2021-12-18",
+    "file": "2021.pdf",
+    "question": "Q2(d)",
+    "page": 5,
+    "method": "CPU components and digital logic",
+    "task": "Shift-register operation",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E078",
+    "date": "2021-12-18",
+    "file": "2021.pdf",
+    "question": "Q3(a)",
+    "page": 6,
+    "method": "Memory maps and address decoding",
+    "task": "RAM, I/O and ROM map",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E079",
+    "date": "2021-12-18",
+    "file": "2021.pdf",
+    "question": "Q3(b)",
+    "page": 6,
+    "method": "Signed arithmetic and condition flags",
+    "task": "Overflow conditions and branch instructions",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT5_Arithm_Computers_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E080",
+    "date": "2021-12-18",
+    "file": "2021.pdf",
+    "question": "Q3(c)",
+    "page": 6,
+    "method": "68HC11 bus-cycle tracing",
+    "task": "Arithmetic and store bus trace",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E081",
+    "date": "2021-12-18",
+    "file": "2021.pdf",
+    "question": "Q3(d)",
+    "page": 7,
+    "method": "Power and technology limits",
+    "task": "Responses to transistor-scaling limits",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf",
+      "lecture-slides/2441-LT8_Multiproc_GPU_Comp_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E082",
+    "date": "2022-12-20",
+    "file": "2022.pdf",
+    "question": "Q1",
+    "page": 3,
+    "method": "Mixed concept review",
+    "task": "Ten concept questions across arithmetic, addressing and performance",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf",
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf",
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT5_Arithm_Computers_2026-27.pdf",
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf",
+      "lecture-slides/2441-LT7_Memory_Hierarchy_2026-27.pdf",
+      "lecture-slides/2441-LT8_Multiproc_GPU_Comp_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E083",
+    "date": "2022-12-20",
+    "file": "2022.pdf",
+    "question": "Q2(a-b)",
+    "page": 7,
+    "method": "I/O programming and interrupt routines",
+    "task": "Port sensor input and interpret camera ISR",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf",
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E084",
+    "date": "2022-12-20",
+    "file": "2022.pdf",
+    "question": "Q2(c)",
+    "page": 8,
+    "method": "DMA and bus arbitration",
+    "task": "Explain batch-transfer efficiency",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E085",
+    "date": "2022-12-20",
+    "file": "2022.pdf",
+    "question": "Q3(a)",
+    "page": 9,
+    "method": "Cache stalls and speedup",
+    "task": "Separate instruction/data miss penalties",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT7_Memory_Hierarchy_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E086",
+    "date": "2022-12-20",
+    "file": "2022.pdf",
+    "question": "Q3(b)",
+    "page": 9,
+    "method": "ARM iterative procedures and tracing",
+    "task": "Generate integer sequence and modify recurrence",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E087",
+    "date": "2022-12-20",
+    "file": "2022.pdf",
+    "question": "Q3(c)",
+    "page": 10,
+    "method": "ARM datapaths and processor features",
+    "task": "Barrel shifter and register-bank roles",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E088",
+    "date": "2023-12-11",
+    "file": "2023.pdf",
+    "question": "Q1(a-b)",
+    "page": 3,
+    "method": "Signed arithmetic and condition flags",
+    "task": "Hex results, flags and signed comparison",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT5_Arithm_Computers_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E089",
+    "date": "2023-12-11",
+    "file": "2023.pdf",
+    "question": "Q1(c)",
+    "page": 3,
+    "method": "Pipeline latency and throughput",
+    "task": "Modified pipeline with register overhead",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E090",
+    "date": "2023-12-11",
+    "file": "2023.pdf",
+    "question": "Q2(a)",
+    "page": 4,
+    "method": "ARM iterative procedures and tracing",
+    "task": "Salary-sum procedure with saved registers",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  },
+  {
+    "id": "E091",
+    "date": "2023-12-11",
+    "file": "2023.pdf",
+    "question": "Q2(b)",
+    "page": 4,
+    "method": "CPU performance comparisons",
+    "task": "Compare controllers with different time units",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E092",
+    "date": "2023-12-11",
+    "file": "2023.pdf",
+    "question": "Q3",
+    "page": 5,
+    "method": "Mixed concept review",
+    "task": "Eleven concept questions across ARM, memory and performance",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf",
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf",
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT5_Arithm_Computers_2026-27.pdf",
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf",
+      "lecture-slides/2441-LT7_Memory_Hierarchy_2026-27.pdf",
+      "lecture-slides/2441-LT8_Multiproc_GPU_Comp_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E093",
+    "date": "2024-12-21",
+    "file": "2024.pdf",
+    "question": "Q1",
+    "page": 3,
+    "method": "Mixed concept review",
+    "task": "Eleven concept questions across arithmetic, CPU and I/O",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf",
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf",
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT5_Arithm_Computers_2026-27.pdf",
+      "lecture-slides/2441-LT6_ARM_Processors_2026-27.pdf",
+      "lecture-slides/2441-LT7_Memory_Hierarchy_2026-27.pdf",
+      "lecture-slides/2441-LT8_Multiproc_GPU_Comp_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E094",
+    "date": "2024-12-21",
+    "file": "2024.pdf",
+    "question": "Q2(a)",
+    "page": 7,
+    "method": "Cache stalls and speedup",
+    "task": "Perfect-cache speedup",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT7_Memory_Hierarchy_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E095",
+    "date": "2024-12-21",
+    "file": "2024.pdf",
+    "question": "Q2(b)",
+    "page": 7,
+    "method": "I/O programming and interrupt routines",
+    "task": "Port sensor input to ARM and explain mechanism",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf",
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf"
+    ]
+  },
+  {
+    "id": "E096",
+    "date": "2024-12-21",
+    "file": "2024.pdf",
+    "question": "Q2(c)",
+    "page": 7,
+    "method": "DMA and bus arbitration",
+    "task": "Explain batch-transfer efficiency",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT2_Basic_CompOrg_Oprs_IO_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E097",
+    "date": "2024-12-21",
+    "file": "2024.pdf",
+    "question": "Q3(a)",
+    "page": 8,
+    "method": "CPU performance comparisons",
+    "task": "Compare three computers",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT1_New_Comp_Org_Techology_2026-27.pdf"
+    ]
+  },
+  {
+    "id": "E098",
+    "date": "2024-12-21",
+    "file": "2024.pdf",
+    "question": "Q3(b)",
+    "page": 8,
+    "method": "Parallel systems and application design",
+    "task": "Multiprocessors and clusters",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT8_Multiproc_GPU_Comp_2026-27.pdf",
+      "lecture-slides/2441-LT9_AIoT_SmartApp_2025-26_Upd.pdf"
+    ]
+  },
+  {
+    "id": "E099",
+    "date": "2024-12-21",
+    "file": "2024.pdf",
+    "question": "Q3(c)",
+    "page": 8,
+    "method": "ARM iterative procedures and tracing",
+    "task": "Complete sequence generator, trace and modify it",
+    "status": "Not started",
+    "lecture_references": [
+      "lecture-slides/2441-LT3_ARM_Assembly_Instr_2026-27_UPD.pdf",
+      "lecture-slides/2441-LT4_ARM_Assembly_Progs_202-27.pdf"
+    ]
+  }
+]

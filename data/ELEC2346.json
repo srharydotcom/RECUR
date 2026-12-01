@@ -1,0 +1,2741 @@
+{
+  "course": "ELEC2346",
+  "scope": "All questions in the nine user-supplied papers",
+  "row_unit": "One coherent workflow, dependent parts combined",
+  "questions": [
+    {
+      "id": "13M-Q1",
+      "paper_key": "13M",
+      "session": "2013 May",
+      "date": "2013-05-25",
+      "question": "Q1",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_149458.pdf",
+      "workflow_key": "reduce",
+      "workflow": "Resistor reduction and branch quantities",
+      "description": "Reduce the wired resistor network between nodes 1 and 2, taking the shorted branch into account.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 7,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 32
+        }
+      ]
+    },
+    {
+      "id": "13M-Q2",
+      "paper_key": "13M",
+      "session": "2013 May",
+      "date": "2013-05-25",
+      "question": "Q2",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_149458.pdf",
+      "workflow_key": "power",
+      "workflow": "Kirchhoff-law current and power calculations",
+      "description": "Find the load resistance that absorbs the specified power in a network with a voltage-controlled voltage source.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 3,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/01_Basic Circuit Principles.pdf",
+          "pdf_page": 15
+        },
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 12
+        }
+      ]
+    },
+    {
+      "id": "13M-Q3",
+      "paper_key": "13M",
+      "session": "2013 May",
+      "date": "2013-05-25",
+      "question": "Q3",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_149458.pdf",
+      "workflow_key": "thevenin",
+      "workflow": "DC Thevenin and Norton equivalents",
+      "description": "Use Thevenin's theorem to obtain current through the 19.2-ohm load in the two-source resistor network.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered; maximum-power extensions need supplementary review",
+      "table_row": 8,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 24
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "13M-Q4",
+      "paper_key": "13M",
+      "session": "2013 May",
+      "date": "2013-05-25",
+      "question": "Q4",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_149458.pdf",
+      "workflow_key": "ac",
+      "workflow": "Single-frequency phasor circuit analysis",
+      "description": "Use nodal analysis with two phase-shifted voltage sources to find the current in the resistor-inductor branch.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Not covered by supplied slides: phasor analysis",
+      "table_row": 4,
+      "repeats_rows": [],
+      "lecture_references": []
+    },
+    {
+      "id": "13M-Q5",
+      "paper_key": "13M",
+      "session": "2013 May",
+      "date": "2013-05-25",
+      "question": "Q5",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_149458.pdf",
+      "workflow_key": "integrator",
+      "workflow": "Op-amp integrators and differentiators",
+      "description": "Draw the specified RC op-amp differentiator and derive and sketch its sinusoidal output.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 4,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 27
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "13M-Q6",
+      "paper_key": "13M",
+      "session": "2013 May",
+      "date": "2013-05-25",
+      "question": "Q6",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_149458.pdf",
+      "workflow_key": "second",
+      "workflow": "RLC complete natural response",
+      "description": "Find the inductor current after the switch disconnects the source from the RLC network; establish the pre-switch state.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 3,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 3
+        },
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 11
+        },
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 13
+        }
+      ]
+    },
+    {
+      "id": "13M-Q7",
+      "paper_key": "13M",
+      "session": "2013 May",
+      "date": "2013-05-25",
+      "question": "Q7",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_149458.pdf",
+      "workflow_key": "diodes",
+      "workflow": "Diode states and piecewise transfer curves",
+      "description": "Determine both ideal-diode states and currents in the biased two-diode network.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 5,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 14
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 21
+        }
+      ]
+    },
+    {
+      "id": "13M-Q8",
+      "paper_key": "13M",
+      "session": "2013 May",
+      "date": "2013-05-25",
+      "question": "Q8",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_149458.pdf",
+      "workflow_key": "bjt",
+      "workflow": "BJT bias, input resistance and amplifier design",
+      "description": "Find the input resistance of the two-transistor circuit in Figure 7.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Not covered by supplied slides: BJT analysis; Ch 04 p. 32 only illustrates an equivalent circuit",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": []
+    },
+    {
+      "id": "13M-Q9",
+      "paper_key": "13M",
+      "session": "2013 May",
+      "date": "2013-05-25",
+      "question": "Q9",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_149458.pdf",
+      "workflow_key": "bjt",
+      "workflow": "BJT bias, input resistance and amplifier design",
+      "description": "Design a common-emitter amplifier for maximum gain subject to output-impedance and base-emitter-bias constraints.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Not covered by supplied slides: BJT analysis; Ch 04 p. 32 only illustrates an equivalent circuit",
+      "table_row": 3,
+      "repeats_rows": [],
+      "lecture_references": []
+    },
+    {
+      "id": "13D-Q1(a-c)",
+      "paper_key": "13D",
+      "session": "2013 Dec",
+      "date": "2013-12-19",
+      "question": "Q1(a-c)",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_150242.pdf",
+      "workflow_key": "reduce",
+      "workflow": "Resistor reduction and branch quantities",
+      "description": "Find three terminal-pair resistances of the resistor array by tracing its internal connections.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 6,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 32
+        }
+      ]
+    },
+    {
+      "id": "13D-Q2(a)",
+      "paper_key": "13D",
+      "session": "2013 Dec",
+      "date": "2013-12-19",
+      "question": "Q2(a)",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_150242.pdf",
+      "workflow_key": "nodal",
+      "workflow": "DC nodal analysis and supernodes",
+      "description": "Determine four node voltages in a resistor network containing voltage and current sources.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 5,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 11
+        },
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "13D-Q2(b)",
+      "paper_key": "13D",
+      "session": "2013 Dec",
+      "date": "2013-12-19",
+      "question": "Q2(b)",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_150242.pdf",
+      "workflow_key": "thevenin",
+      "workflow": "DC Thevenin and Norton equivalents",
+      "description": "Use Thevenin's theorem to find the 2-ohm resistor current in the same network as Q2(a).",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered; maximum-power extensions need supplementary review",
+      "table_row": 7,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 24
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "13D-Q3",
+      "paper_key": "13D",
+      "session": "2013 Dec",
+      "date": "2013-12-19",
+      "question": "Q3",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_150242.pdf",
+      "workflow_key": "identify",
+      "workflow": "Recover an equivalent from terminal measurements",
+      "description": "Infer battery source resistance from open-circuit and loaded voltages, then transform its Thevenin model to Norton form.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Partial: terminal equivalence covered; maximum-power extension supplementary",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        }
+      ]
+    },
+    {
+      "id": "13D-Q4",
+      "paper_key": "13D",
+      "session": "2013 Dec",
+      "date": "2013-12-19",
+      "question": "Q4",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_150242.pdf",
+      "workflow_key": "linearop",
+      "workflow": "Linear op-amp gain, summing and difference design",
+      "description": "Design a two-op-amp circuit with a voltage reference to realize the specified gain and DC offset.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered; rail-limit checks use the stated exam supplies",
+      "table_row": 5,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 5
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 17
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 19
+        }
+      ]
+    },
+    {
+      "id": "13D-Q5(a-b)",
+      "paper_key": "13D",
+      "session": "2013 Dec",
+      "date": "2013-12-19",
+      "question": "Q5(a-b)",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_150242.pdf",
+      "workflow_key": "constitutive",
+      "workflow": "Storage-element current, voltage and energy",
+      "description": "Use capacitor combinations and voltage division to find two sinusoidal capacitor voltages, then choose an added capacitor for the specified peak source current.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 3,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 7
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 18
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 26
+        }
+      ]
+    },
+    {
+      "id": "13D-Q6",
+      "paper_key": "13D",
+      "session": "2013 Dec",
+      "date": "2013-12-19",
+      "question": "Q6",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_150242.pdf",
+      "workflow_key": "first",
+      "workflow": "Switched first-order RC and RL response",
+      "description": "Obtain inductor current before and after switching in an RL network with two DC sources.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 5,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 17
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 23
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 26
+        }
+      ]
+    },
+    {
+      "id": "13D-Q7",
+      "paper_key": "13D",
+      "session": "2013 Dec",
+      "date": "2013-12-19",
+      "question": "Q7",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_150242.pdf",
+      "workflow_key": "multiac",
+      "workflow": "DC and AC superposition across frequencies",
+      "description": "Find the time-domain steady-state battery current by combining DC and sinusoidal source contributions.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Partial: superposition covered; phasor methods not supplied",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 9
+        }
+      ]
+    },
+    {
+      "id": "13D-Q8",
+      "paper_key": "13D",
+      "session": "2013 Dec",
+      "date": "2013-12-19",
+      "question": "Q8",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_150242.pdf",
+      "workflow_key": "diodes",
+      "workflow": "Diode states and piecewise transfer curves",
+      "description": "Plot output against input for a diode-shunted resistor divider using a constant forward-voltage model.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 4,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 14
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 21
+        }
+      ]
+    },
+    {
+      "id": "13D-Q9",
+      "paper_key": "13D",
+      "session": "2013 Dec",
+      "date": "2013-12-19",
+      "question": "Q9",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_150242.pdf",
+      "workflow_key": "bjt",
+      "workflow": "BJT bias, input resistance and amplifier design",
+      "description": "Find collector voltage and emitter current using the stated large-beta BJT approximation and forward-voltage drop.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Not covered by supplied slides: BJT analysis; Ch 04 p. 32 only illustrates an equivalent circuit",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": []
+    },
+    {
+      "id": "14-Q1",
+      "paper_key": "14",
+      "session": "2014 Dec",
+      "date": "2014-12-16",
+      "question": "Q1",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_151640.pdf",
+      "workflow_key": "reduce",
+      "workflow": "Resistor reduction and branch quantities",
+      "description": "Reduce the multi-loop resistor network to its two-terminal equivalent resistance.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 5,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 32
+        }
+      ]
+    },
+    {
+      "id": "14-Q2",
+      "paper_key": "14",
+      "session": "2014 Dec",
+      "date": "2014-12-16",
+      "question": "Q2",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_151640.pdf",
+      "workflow_key": "power",
+      "workflow": "Kirchhoff-law current and power calculations",
+      "description": "Express power delivered by the voltage source in terms of the dependent current-source gain.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/01_Basic Circuit Principles.pdf",
+          "pdf_page": 15
+        },
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 12
+        }
+      ]
+    },
+    {
+      "id": "14-Q3",
+      "paper_key": "14",
+      "session": "2014 Dec",
+      "date": "2014-12-16",
+      "question": "Q3",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_151640.pdf",
+      "workflow_key": "thevenin",
+      "workflow": "DC Thevenin and Norton equivalents",
+      "description": "Find Thevenin and Norton equivalents at a-b for the mixed independent-source circuit.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered; maximum-power extensions need supplementary review",
+      "table_row": 6,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 24
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "14-Q4",
+      "paper_key": "14",
+      "session": "2014 Dec",
+      "date": "2014-12-16",
+      "question": "Q4",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_151640.pdf",
+      "workflow_key": "dynamicop",
+      "workflow": "RC-driven op-amp differential relation",
+      "description": "Derive the input-output relation for a non-inverting amplifier driven through an RC network.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered principles",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 13
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 7
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "14-Q5(a-b)",
+      "paper_key": "14",
+      "session": "2014 Dec",
+      "date": "2014-12-16",
+      "question": "Q5(a-b)",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_151640.pdf",
+      "workflow_key": "first",
+      "workflow": "Switched first-order RC and RL response",
+      "description": "Find transient current during two switch intervals, reducing capacitor combinations and carrying the first interval's state forward.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 4,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 17
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 23
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 26
+        }
+      ]
+    },
+    {
+      "id": "14-Q6",
+      "paper_key": "14",
+      "session": "2014 Dec",
+      "date": "2014-12-16",
+      "question": "Q6",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_151640.pdf",
+      "workflow_key": "filter",
+      "workflow": "Frequency response, resonance and filter design",
+      "description": "Determine resonance frequency and bandwidth of the driven parallel reactive network as seen by the capacitor.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Not covered by supplied slides: frequency response and filters",
+      "table_row": 5,
+      "repeats_rows": [],
+      "lecture_references": []
+    },
+    {
+      "id": "14-Q7(a)",
+      "paper_key": "14",
+      "session": "2014 Dec",
+      "date": "2014-12-16",
+      "question": "Q7(a)",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_151640.pdf",
+      "workflow_key": "filter",
+      "workflow": "Frequency response, resonance and filter design",
+      "description": "Find the excitation frequency that makes the series LC branch voltage zero.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Not covered by supplied slides: frequency response and filters",
+      "table_row": 6,
+      "repeats_rows": [],
+      "lecture_references": []
+    },
+    {
+      "id": "14-Q7(b)",
+      "paper_key": "14",
+      "session": "2014 Dec",
+      "date": "2014-12-16",
+      "question": "Q7(b)",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_151640.pdf",
+      "workflow_key": "ac",
+      "workflow": "Single-frequency phasor circuit analysis",
+      "description": "Find the time-domain output voltage of the sinusoidally driven resistor-capacitor-inductor network.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Not covered by supplied slides: phasor analysis",
+      "table_row": 3,
+      "repeats_rows": [],
+      "lecture_references": []
+    },
+    {
+      "id": "14-Q8",
+      "paper_key": "14",
+      "session": "2014 Dec",
+      "date": "2014-12-16",
+      "question": "Q8",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_151640.pdf",
+      "workflow_key": "diodes",
+      "workflow": "Diode states and piecewise transfer curves",
+      "description": "Identify conducting and blocking diodes in the four-input diode circuit and find its output using a 0.7-V model.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "13M-Q7"
+      ],
+      "priority_reason": "Assume and verify diode conduction states at fixed DC inputs; diode models differ.",
+      "coverage": "Covered",
+      "table_row": 3,
+      "repeats_rows": [
+        5
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 14
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 21
+        }
+      ]
+    },
+    {
+      "id": "15-Q1",
+      "paper_key": "15",
+      "session": "2015 Dec",
+      "date": "2015-12-11",
+      "question": "Q1",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_153014.pdf",
+      "workflow_key": "reduce",
+      "workflow": "Resistor reduction and branch quantities",
+      "description": "Find the equivalent resistance of an unbalanced resistor bridge.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "14-Q1",
+        "13D-Q1(a-c)",
+        "13M-Q1"
+      ],
+      "priority_reason": "Redraw nodes and reduce resistance; bridge reduction may require delta-wye conversion.",
+      "coverage": "Covered",
+      "table_row": 3,
+      "repeats_rows": [
+        5,
+        6,
+        7
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 32
+        }
+      ]
+    },
+    {
+      "id": "15-Q2",
+      "paper_key": "15",
+      "session": "2015 Dec",
+      "date": "2015-12-11",
+      "question": "Q2",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_153014.pdf",
+      "workflow_key": "reduce",
+      "workflow": "Resistor reduction and branch quantities",
+      "description": "Trace the common nodes in the equal-resistor network to determine the indicated voltage and current.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 4,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 32
+        }
+      ]
+    },
+    {
+      "id": "15-Q3",
+      "paper_key": "15",
+      "session": "2015 Dec",
+      "date": "2015-12-11",
+      "question": "Q3",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_153014.pdf",
+      "workflow_key": "thevenin",
+      "workflow": "DC Thevenin and Norton equivalents",
+      "description": "Remove the specified capacitor and obtain the Norton equivalent of the remaining source-resistor network.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered; maximum-power extensions need supplementary review",
+      "table_row": 5,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 24
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "15-Q4",
+      "paper_key": "15",
+      "session": "2015 Dec",
+      "date": "2015-12-11",
+      "question": "Q4",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_153014.pdf",
+      "workflow_key": "linearop",
+      "workflow": "Linear op-amp gain, summing and difference design",
+      "description": "Derive the weighted input-output expression for a summing amplifier with a driven non-inverting terminal.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered; rail-limit checks use the stated exam supplies",
+      "table_row": 4,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 5
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 17
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 19
+        }
+      ]
+    },
+    {
+      "id": "15-Q5",
+      "paper_key": "15",
+      "session": "2015 Dec",
+      "date": "2015-12-11",
+      "question": "Q5",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_153014.pdf",
+      "workflow_key": "ac",
+      "workflow": "Single-frequency phasor circuit analysis",
+      "description": "Calculate current and voltage in one resistor branch of a parallel impedance network supplied by a phasor current source.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Not covered by supplied slides: phasor analysis",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": []
+    },
+    {
+      "id": "15-Q6",
+      "paper_key": "15",
+      "session": "2015 Dec",
+      "date": "2015-12-11",
+      "question": "Q6",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_153014.pdf",
+      "workflow_key": "first",
+      "workflow": "Switched first-order RC and RL response",
+      "description": "Find capacitor voltage after a long-held switch changes position between two DC networks.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 3,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 17
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 23
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 26
+        }
+      ]
+    },
+    {
+      "id": "15-Q7",
+      "paper_key": "15",
+      "session": "2015 Dec",
+      "date": "2015-12-11",
+      "question": "Q7",
+      "pdf_page": 5,
+      "file": "past-papers/exambase_153014.pdf",
+      "workflow_key": "filter",
+      "workflow": "Frequency response, resonance and filter design",
+      "description": "Find the frequency at which the magnitude of the RC low-pass voltage ratio is one half.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Not covered by supplied slides: frequency response and filters",
+      "table_row": 4,
+      "repeats_rows": [],
+      "lecture_references": []
+    },
+    {
+      "id": "15-Q8",
+      "paper_key": "15",
+      "session": "2015 Dec",
+      "date": "2015-12-11",
+      "question": "Q8",
+      "pdf_page": 5,
+      "file": "past-papers/exambase_153014.pdf",
+      "workflow_key": "small",
+      "workflow": "Diode bias and small-signal response",
+      "description": "Determine the diode's DC bias and incremental resistance, then the amplitude of its small sinusoidal voltage.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "16-Q11",
+        "19-Q10"
+      ],
+      "priority_reason": "Separate DC bias from incremental response and solve a small-signal resistor network; state any coupling-capacitor assumptions.",
+      "coverage": "Covered; coupling-capacitor assumptions must be stated where relevant",
+      "table_row": 3,
+      "repeats_rows": [
+        2,
+        1
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 25
+        }
+      ]
+    },
+    {
+      "id": "16-Q1",
+      "paper_key": "16",
+      "session": "2016 Dec",
+      "date": "2016-12-15",
+      "question": "Q1",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_154358.pdf",
+      "workflow_key": "nodal",
+      "workflow": "DC nodal analysis and supernodes",
+      "description": "Find three node voltages and a branch current using independent and current-controlled voltage-source constraints.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 4,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 11
+        },
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "16-Q2",
+      "paper_key": "16",
+      "session": "2016 Dec",
+      "date": "2016-12-15",
+      "question": "Q2",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_154358.pdf",
+      "workflow_key": "thevenin",
+      "workflow": "DC Thevenin and Norton equivalents",
+      "description": "Obtain both DC terminal equivalents for a network containing several independent voltage and current sources.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered; maximum-power extensions need supplementary review",
+      "table_row": 4,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 24
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "16-Q3",
+      "paper_key": "16",
+      "session": "2016 Dec",
+      "date": "2016-12-15",
+      "question": "Q3",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_154358.pdf",
+      "workflow_key": "identify",
+      "workflow": "Recover an equivalent from terminal measurements",
+      "description": "Infer the linear circuit's equivalent from the measured voltage-current table, then find a new load current and maximum delivered power.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "13D-Q3"
+      ],
+      "priority_reason": "Infer source-equivalent parameters from terminal measurements; the representative adds maximum power.",
+      "coverage": "Partial: terminal equivalence covered; maximum-power extension supplementary",
+      "table_row": 1,
+      "repeats_rows": [
+        2
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        }
+      ]
+    },
+    {
+      "id": "16-Q4",
+      "paper_key": "16",
+      "session": "2016 Dec",
+      "date": "2016-12-15",
+      "question": "Q4",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_154358.pdf",
+      "workflow_key": "equivcl",
+      "workflow": "Equivalent capacitance and inductance",
+      "description": "Redraw the wired capacitor network and find its equivalent capacitance between a-b.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 4,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 14
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 22
+        }
+      ]
+    },
+    {
+      "id": "16-Q5",
+      "paper_key": "16",
+      "session": "2016 Dec",
+      "date": "2016-12-15",
+      "question": "Q5",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_154358.pdf",
+      "workflow_key": "pump",
+      "workflow": "Howland current-pump analysis",
+      "description": "Derive load current versus input voltage for the Howland circuit and explain its current-pump behaviour.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered principles; unfamiliar topology",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 5
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 13
+        }
+      ]
+    },
+    {
+      "id": "16-Q6",
+      "paper_key": "16",
+      "session": "2016 Dec",
+      "date": "2016-12-15",
+      "question": "Q6",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_154358.pdf",
+      "workflow_key": "integrator",
+      "workflow": "Op-amp integrators and differentiators",
+      "description": "Find the load current of an op-amp integrator driven by the stated constant voltage; retain any required initial-state assumption.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 3,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 27
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "16-Q7",
+      "paper_key": "16",
+      "session": "2016 Dec",
+      "date": "2016-12-15",
+      "question": "Q7",
+      "pdf_page": 5,
+      "file": "past-papers/exambase_154358.pdf",
+      "workflow_key": "multiac",
+      "workflow": "DC and AC superposition across frequencies",
+      "description": "Find output voltage with a DC source and two sinusoidal sources at different angular frequencies.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "13D-Q7"
+      ],
+      "priority_reason": "Solve DC and sinusoidal source contributions separately and combine in the time domain.",
+      "coverage": "Partial: superposition covered; phasor methods not supplied",
+      "table_row": 1,
+      "repeats_rows": [
+        2
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 9
+        }
+      ]
+    },
+    {
+      "id": "16-Q8",
+      "paper_key": "16",
+      "session": "2016 Dec",
+      "date": "2016-12-15",
+      "question": "Q8",
+      "pdf_page": 5,
+      "file": "past-papers/exambase_154358.pdf",
+      "workflow_key": "ac",
+      "workflow": "Single-frequency phasor circuit analysis",
+      "description": "Use mesh analysis to obtain the indicated current in the sinusoidally driven RC/RL network.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "13M-Q4",
+        "14-Q7(b)",
+        "15-Q5"
+      ],
+      "priority_reason": "Solve a single-frequency impedance circuit using Kirchhoff equations; specified nodal/mesh methods differ.",
+      "coverage": "Not covered by supplied slides: phasor analysis",
+      "table_row": 1,
+      "repeats_rows": [
+        4,
+        3,
+        2
+      ],
+      "lecture_references": []
+    },
+    {
+      "id": "16-Q9",
+      "paper_key": "16",
+      "session": "2016 Dec",
+      "date": "2016-12-15",
+      "question": "Q9",
+      "pdf_page": 5,
+      "file": "past-papers/exambase_154358.pdf",
+      "workflow_key": "filter",
+      "workflow": "Frequency response, resonance and filter design",
+      "description": "Choose components for the specified active high-pass cutoff frequency.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "15-Q7"
+      ],
+      "priority_reason": "Derive a first-order RC frequency response and impose a magnitude/cutoff condition; active high-pass versus passive low-pass.",
+      "coverage": "Not covered by supplied slides: frequency response and filters",
+      "table_row": 3,
+      "repeats_rows": [
+        4
+      ],
+      "lecture_references": []
+    },
+    {
+      "id": "16-Q10",
+      "paper_key": "16",
+      "session": "2016 Dec",
+      "date": "2016-12-15",
+      "question": "Q10",
+      "pdf_page": 6,
+      "file": "past-papers/exambase_154358.pdf",
+      "workflow_key": "diodes",
+      "workflow": "Diode states and piecewise transfer curves",
+      "description": "Derive the piecewise input-output relation of the oppositely oriented biased ideal-diode branches.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 14
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 21
+        }
+      ]
+    },
+    {
+      "id": "16-Q11",
+      "paper_key": "16",
+      "session": "2016 Dec",
+      "date": "2016-12-15",
+      "question": "Q11",
+      "pdf_page": 6,
+      "file": "past-papers/exambase_154358.pdf",
+      "workflow_key": "small",
+      "workflow": "Diode bias and small-signal response",
+      "description": "Find the incremental output change for a two-diode bias circuit after a specified input change; discuss the small-signal approximation.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered; coupling-capacitor assumptions must be stated where relevant",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 25
+        }
+      ]
+    },
+    {
+      "id": "17-Q1(a-c)",
+      "paper_key": "17",
+      "session": "2017 Dec",
+      "date": "2017-12-19",
+      "question": "Q1(a-c)",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_155672.pdf",
+      "workflow_key": "maxpower",
+      "workflow": "Maximum DC load power and efficiency",
+      "description": "Choose the load for maximum power, calculate that power, and find the fraction of source power reaching the load.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Partial: equivalent circuits and power covered; maximum-power theorem not explicitly taught in supplied deck",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/01_Basic Circuit Principles.pdf",
+          "pdf_page": 15
+        }
+      ]
+    },
+    {
+      "id": "17-Q2",
+      "paper_key": "17",
+      "session": "2017 Dec",
+      "date": "2017-12-19",
+      "question": "Q2",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_155672.pdf",
+      "workflow_key": "nodal",
+      "workflow": "DC nodal analysis and supernodes",
+      "description": "Write the node-voltage equations by inspection for the resistor/current-source network.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "13D-Q2(a)"
+      ],
+      "priority_reason": "Build node equations from incident branches; the older question additionally requires voltage-source constraints and numerical solution.",
+      "coverage": "Covered",
+      "table_row": 2,
+      "repeats_rows": [
+        5
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 11
+        },
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "17-Q3",
+      "paper_key": "17",
+      "session": "2017 Dec",
+      "date": "2017-12-19",
+      "question": "Q3",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_155672.pdf",
+      "workflow_key": "nodal",
+      "workflow": "DC nodal analysis and supernodes",
+      "description": "Find the indicated voltage with coupled voltage-controlled sources and independent sources; retain all controlling-voltage relations.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 3,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 11
+        },
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "17-Q4(a-b)",
+      "paper_key": "17",
+      "session": "2017 Dec",
+      "date": "2017-12-19",
+      "question": "Q4(a-b)",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_155672.pdf",
+      "workflow_key": "linearop",
+      "workflow": "Linear op-amp gain, summing and difference design",
+      "description": "Design a gain-eight difference amplifier, then find the allowed input range before its stated supply rails are reached.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered; rail-limit checks use the stated exam supplies",
+      "table_row": 3,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 5
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 17
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 19
+        }
+      ]
+    },
+    {
+      "id": "17-Q5(a)",
+      "paper_key": "17",
+      "session": "2017 Dec",
+      "date": "2017-12-19",
+      "question": "Q5(a)",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_155672.pdf",
+      "workflow_key": "equivcl",
+      "workflow": "Equivalent capacitance and inductance",
+      "description": "Find equivalent capacitance in the triangular capacitor network.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "16-Q4"
+      ],
+      "priority_reason": "Trace common nodes and reduce a capacitor network.",
+      "coverage": "Covered",
+      "table_row": 2,
+      "repeats_rows": [
+        4
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 14
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 22
+        }
+      ]
+    },
+    {
+      "id": "17-Q5(b)",
+      "paper_key": "17",
+      "session": "2017 Dec",
+      "date": "2017-12-19",
+      "question": "Q5(b)",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_155672.pdf",
+      "workflow_key": "equivcl",
+      "workflow": "Equivalent capacitance and inductance",
+      "description": "Find equivalent inductance in the wired inductor network.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 3,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 14
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 22
+        }
+      ]
+    },
+    {
+      "id": "17-Q6(a-b)",
+      "paper_key": "17",
+      "session": "2017 Dec",
+      "date": "2017-12-19",
+      "question": "Q6(a-b)",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_155672.pdf",
+      "workflow_key": "constitutive",
+      "workflow": "Storage-element current, voltage and energy",
+      "description": "Use a prescribed exponential branch current and an initial total current to determine all currents and voltages in an inductor network.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 7
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 18
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 26
+        }
+      ]
+    },
+    {
+      "id": "17-Q7(a-d)",
+      "paper_key": "17",
+      "session": "2017 Dec",
+      "date": "2017-12-19",
+      "question": "Q7(a-d)",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_155672.pdf",
+      "workflow_key": "roots",
+      "workflow": "RLC characteristic roots and damping design",
+      "description": "Find parallel-RLC characteristic roots, classify two resistance cases, and choose resistance for critical damping.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 5
+        },
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 11
+        }
+      ]
+    },
+    {
+      "id": "17-Q8",
+      "paper_key": "17",
+      "session": "2017 Dec",
+      "date": "2017-12-19",
+      "question": "Q8",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_155672.pdf",
+      "workflow_key": "acth",
+      "workflow": "AC Thevenin equivalent and impedance matching",
+      "description": "Find the AC Thevenin equivalent of a dependent-source impedance network at a-b.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Partial: DC equivalent method covered; AC impedance and power matching not supplied",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 24
+        }
+      ]
+    },
+    {
+      "id": "17-Q9",
+      "paper_key": "17",
+      "session": "2017 Dec",
+      "date": "2017-12-19",
+      "question": "Q9",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_155672.pdf",
+      "workflow_key": "integrator",
+      "workflow": "Op-amp integrators and differentiators",
+      "description": "Carry an integrator's capacitor voltage through two input intervals and find the time to output saturation.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 27
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "18-Q1(a-c)",
+      "paper_key": "18",
+      "session": "2018 Dec",
+      "date": "2018-12-17",
+      "question": "Q1(a-c)",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_157347.pdf",
+      "workflow_key": "maxpower",
+      "workflow": "Maximum DC load power and efficiency",
+      "description": "Determine the optimum bridge load, maximum delivered power and efficiency relative to the independent voltage source.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "17-Q1(a-c)"
+      ],
+      "priority_reason": "Find a DC equivalent, match the load, then compute power and source efficiency.",
+      "coverage": "Partial: equivalent circuits and power covered; maximum-power theorem not explicitly taught in supplied deck",
+      "table_row": 1,
+      "repeats_rows": [
+        2
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/01_Basic Circuit Principles.pdf",
+          "pdf_page": 15
+        }
+      ]
+    },
+    {
+      "id": "18-Q2",
+      "paper_key": "18",
+      "session": "2018 Dec",
+      "date": "2018-12-17",
+      "question": "Q2",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_157347.pdf",
+      "workflow_key": "mesh",
+      "workflow": "DC mesh equations by inspection",
+      "description": "Write four mesh-current equations by inspection with the correct source-polarity signs.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 17
+        },
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 32
+        }
+      ]
+    },
+    {
+      "id": "18-Q3",
+      "paper_key": "18",
+      "session": "2018 Dec",
+      "date": "2018-12-17",
+      "question": "Q3",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_157347.pdf",
+      "workflow_key": "integrator",
+      "workflow": "Op-amp integrators and differentiators",
+      "description": "Find the ramp output of an ideal integrator after a DC input is applied, given zero initial capacitor voltage.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "16-Q6",
+        "17-Q9"
+      ],
+      "priority_reason": "Integrate an applied constant voltage with capacitor initial conditions; extend to current or rail-crossing time.",
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [
+        3,
+        2
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 27
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "18-Q4(a)",
+      "paper_key": "18",
+      "session": "2018 Dec",
+      "date": "2018-12-17",
+      "question": "Q4(a)",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_157347.pdf",
+      "workflow_key": "analog",
+      "workflow": "Analog-computer differential-equation synthesis",
+      "description": "Design an op-amp analog computer to realize the specified second-order differential equation.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 32
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 34
+        }
+      ]
+    },
+    {
+      "id": "18-Q4(b)",
+      "paper_key": "18",
+      "session": "2018 Dec",
+      "date": "2018-12-17",
+      "question": "Q4(b)",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_157347.pdf",
+      "workflow_key": "equivcl",
+      "workflow": "Equivalent capacitance and inductance",
+      "description": "Reduce the inductors after recognizing the outer wire's common node.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "17-Q5(b)"
+      ],
+      "priority_reason": "Redraw wires as common nodes and reduce uncoupled inductors.",
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [
+        3
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 14
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 22
+        }
+      ]
+    },
+    {
+      "id": "18-Q5(a)",
+      "paper_key": "18",
+      "session": "2018 Dec",
+      "date": "2018-12-17",
+      "question": "Q5(a)",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_157347.pdf",
+      "workflow_key": "filter",
+      "workflow": "Frequency response, resonance and filter design",
+      "description": "Design the series-RLC band-pass circuit for the given cutoff frequencies and resistance; calculate L, C, resonance and bandwidth.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "14-Q6"
+      ],
+      "priority_reason": "Use RLC resonance and bandwidth conditions, with different series/parallel topologies.",
+      "coverage": "Not covered by supplied slides: frequency response and filters",
+      "table_row": 1,
+      "repeats_rows": [
+        5
+      ],
+      "lecture_references": []
+    },
+    {
+      "id": "18-Q5(b)",
+      "paper_key": "18",
+      "session": "2018 Dec",
+      "date": "2018-12-17",
+      "question": "Q5(b)",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_157347.pdf",
+      "workflow_key": "filter",
+      "workflow": "Frequency response, resonance and filter design",
+      "description": "Calculate resonance frequency for an inductor in series with a parallel RC branch.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Not covered by supplied slides: frequency response and filters",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": []
+    },
+    {
+      "id": "18-Q6",
+      "paper_key": "18",
+      "session": "2018 Dec",
+      "date": "2018-12-17",
+      "question": "Q6",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_157347.pdf",
+      "workflow_key": "first",
+      "workflow": "Switched first-order RC and RL response",
+      "description": "Determine inductor current through two switch events and evaluate it at one time in each interval.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "13D-Q6"
+      ],
+      "priority_reason": "Solve RL exponentials from initial current, final current and time constant; the representative adds a second switch.",
+      "coverage": "Covered",
+      "table_row": 2,
+      "repeats_rows": [
+        5
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 17
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 23
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 26
+        }
+      ]
+    },
+    {
+      "id": "18-Q7(a-d)",
+      "paper_key": "18",
+      "session": "2018 Dec",
+      "date": "2018-12-17",
+      "question": "Q7(a-d)",
+      "pdf_page": 5,
+      "file": "past-papers/exambase_157347.pdf",
+      "workflow_key": "second",
+      "workflow": "RLC complete natural response",
+      "description": "Find parallel-RLC roots and initial derivative, obtain the voltage response, and sketch it over the requested interval.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 3
+        },
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 11
+        },
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 13
+        }
+      ]
+    },
+    {
+      "id": "18-Q8",
+      "paper_key": "18",
+      "session": "2018 Dec",
+      "date": "2018-12-17",
+      "question": "Q8",
+      "pdf_page": 5,
+      "file": "past-papers/exambase_157347.pdf",
+      "workflow_key": "acth",
+      "workflow": "AC Thevenin equivalent and impedance matching",
+      "description": "Find the dependent-source AC Thevenin equivalent, the load impedance for maximum average power, and that power.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "17-Q8"
+      ],
+      "priority_reason": "Find a dependent-source complex Thevenin equivalent; the representative additionally asks for conjugate power matching.",
+      "coverage": "Partial: DC equivalent method covered; AC impedance and power matching not supplied",
+      "table_row": 1,
+      "repeats_rows": [
+        2
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 24
+        }
+      ]
+    },
+    {
+      "id": "19-Q1",
+      "paper_key": "19",
+      "session": "2019 Dec",
+      "date": "2019-12-10",
+      "question": "Q1",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_158639.pdf",
+      "workflow_key": "reduce",
+      "workflow": "Resistor reduction and branch quantities",
+      "description": "Replace the inductor and capacitor by their DC steady-state models and find the input resistance.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 2,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 32
+        }
+      ]
+    },
+    {
+      "id": "19-Q2",
+      "paper_key": "19",
+      "session": "2019 Dec",
+      "date": "2019-12-10",
+      "question": "Q2",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_158639.pdf",
+      "workflow_key": "nodal",
+      "workflow": "DC nodal analysis and supernodes",
+      "description": "Use supernode constraints and a dependent source to determine every node voltage and the indicated branch current.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "16-Q1",
+        "13D-Q2(a)",
+        "17-Q3"
+      ],
+      "priority_reason": "KCL plus voltage-source and controlling-variable constraints.",
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [
+        4,
+        5,
+        3
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 11
+        },
+        {
+          "file": "lecture-slides/03_Methods of Analysis.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "19-Q3",
+      "paper_key": "19",
+      "session": "2019 Dec",
+      "date": "2019-12-10",
+      "question": "Q3",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_158639.pdf",
+      "workflow_key": "superposition",
+      "workflow": "DC superposition with dependent sources",
+      "description": "Find two currents and one voltage by superposition while keeping both dependent sources active.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 15
+        }
+      ]
+    },
+    {
+      "id": "19-Q4",
+      "paper_key": "19",
+      "session": "2019 Dec",
+      "date": "2019-12-10",
+      "question": "Q4",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_158639.pdf",
+      "workflow_key": "thevenin",
+      "workflow": "DC Thevenin and Norton equivalents",
+      "description": "Find both DC equivalents and the load resistance for maximum power transfer.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered; maximum-power extensions need supplementary review",
+      "table_row": 3,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 24
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "19-Q5",
+      "paper_key": "19",
+      "session": "2019 Dec",
+      "date": "2019-12-10",
+      "question": "Q5",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_158639.pdf",
+      "workflow_key": "synthesis",
+      "workflow": "Reconstruct a circuit from its equivalent",
+      "description": "Reconstruct a source-resistor circuit from its component list and stated Thevenin voltage and resistance.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered principles; inverse-design extension",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 16
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        }
+      ]
+    },
+    {
+      "id": "19-Q6",
+      "paper_key": "19",
+      "session": "2019 Dec",
+      "date": "2019-12-10",
+      "question": "Q6",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_158639.pdf",
+      "workflow_key": "linearop",
+      "workflow": "Linear op-amp gain, summing and difference design",
+      "description": "Choose resistor values in the two-op-amp circuit to realize a gain-five voltage difference.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "17-Q4(a-b)",
+        "13D-Q4"
+      ],
+      "priority_reason": "Choose resistor ratios to implement a specified linear input combination; topology and offset differ.",
+      "coverage": "Covered; rail-limit checks use the stated exam supplies",
+      "table_row": 2,
+      "repeats_rows": [
+        3,
+        5
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 5
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 17
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 19
+        }
+      ]
+    },
+    {
+      "id": "19-Q7",
+      "paper_key": "19",
+      "session": "2019 Dec",
+      "date": "2019-12-10",
+      "question": "Q7",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_158639.pdf",
+      "workflow_key": "comparator",
+      "workflow": "Op-amp comparator transfer characteristic",
+      "description": "Sketch the comparator transfer curve relative to the reference voltage and explain rail switching.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Partial: open-loop model covered; comparator application not explicitly developed",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 6
+        }
+      ]
+    },
+    {
+      "id": "19-Q8",
+      "paper_key": "19",
+      "session": "2019 Dec",
+      "date": "2019-12-10",
+      "question": "Q8",
+      "pdf_page": 5,
+      "file": "past-papers/exambase_158639.pdf",
+      "workflow_key": "first",
+      "workflow": "Switched first-order RC and RL response",
+      "description": "Find current when a resistor is removed and reconnected 100 ms later in the RC circuit.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "14-Q5(a-b)",
+        "15-Q6"
+      ],
+      "priority_reason": "Find RC initial/final voltages and time constants, carrying voltage across switching events.",
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [
+        4,
+        3
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 4
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 17
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 23
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 26
+        }
+      ]
+    },
+    {
+      "id": "19-Q9",
+      "paper_key": "19",
+      "session": "2019 Dec",
+      "date": "2019-12-10",
+      "question": "Q9",
+      "pdf_page": 5,
+      "file": "past-papers/exambase_158639.pdf",
+      "workflow_key": "diodes",
+      "workflow": "Diode states and piecewise transfer curves",
+      "description": "Sketch the ideal-diode network's piecewise voltage transfer characteristic with both bias sources included.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "16-Q10",
+        "13D-Q8"
+      ],
+      "priority_reason": "Divide the input range into diode-state regions and verify threshold inequalities.",
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [
+        2,
+        4
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 14
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 21
+        }
+      ]
+    },
+    {
+      "id": "19-Q10",
+      "paper_key": "19",
+      "session": "2019 Dec",
+      "date": "2019-12-10",
+      "question": "Q10",
+      "pdf_page": 6,
+      "file": "past-papers/exambase_158639.pdf",
+      "workflow_key": "small",
+      "workflow": "Diode bias and small-signal response",
+      "description": "Obtain the small-signal diode-circuit voltage ratio, explicitly stating treatment of the coupling capacitors.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered; coupling-capacitor assumptions must be stated where relevant",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/06_Diodes.pdf",
+          "pdf_page": 25
+        }
+      ]
+    },
+    {
+      "id": "20-A1",
+      "paper_key": "20",
+      "session": "2020 Dec",
+      "date": "2020-12-18",
+      "question": "A1",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_160751.pdf",
+      "workflow_key": "reduce",
+      "workflow": "Resistor reduction and branch quantities",
+      "description": "Recognize the balanced bridge and calculate the current through its series supply resistor.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "15-Q2",
+        "19-Q1"
+      ],
+      "priority_reason": "Identify common or equipotential nodes before reduction and current recovery; the 2019 case also uses DC storage-element models.",
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [
+        4,
+        2
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 20
+        },
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 32
+        }
+      ]
+    },
+    {
+      "id": "20-A2",
+      "paper_key": "20",
+      "session": "2020 Dec",
+      "date": "2020-12-18",
+      "question": "A2",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_160751.pdf",
+      "workflow_key": "power",
+      "workflow": "Kirchhoff-law current and power calculations",
+      "description": "Infer LED current from the sense-resistor voltage and use KCL/KVL to find the parallel resistor current; no diode I-V model is needed.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/01_Basic Circuit Principles.pdf",
+          "pdf_page": 15
+        },
+        {
+          "file": "lecture-slides/02_Basic Circuit Laws.pdf",
+          "pdf_page": 12
+        }
+      ]
+    },
+    {
+      "id": "20-A3",
+      "paper_key": "20",
+      "session": "2020 Dec",
+      "date": "2020-12-18",
+      "question": "A3",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_160751.pdf",
+      "workflow_key": "opconcept",
+      "workflow": "Ideal op-amp properties",
+      "description": "State two characteristics of an ideal operational amplifier.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 5
+        }
+      ]
+    },
+    {
+      "id": "20-A4",
+      "paper_key": "20",
+      "session": "2020 Dec",
+      "date": "2020-12-18",
+      "question": "A4",
+      "pdf_page": 2,
+      "file": "past-papers/exambase_160751.pdf",
+      "workflow_key": "constitutive",
+      "workflow": "Storage-element current, voltage and energy",
+      "description": "Integrate the prescribed capacitor current with its initial voltage and find the time of minimum stored energy.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 7
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 18
+        },
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 26
+        }
+      ]
+    },
+    {
+      "id": "20-B1(a-d)",
+      "paper_key": "20",
+      "session": "2020 Dec",
+      "date": "2020-12-18",
+      "question": "B1(a-d)",
+      "pdf_page": 3,
+      "file": "past-papers/exambase_160751.pdf",
+      "workflow_key": "initial",
+      "workflow": "Inductor switching instant and stored energy",
+      "description": "Use the given pre-switch resistor voltage to find initial inductor current, post-switch resistor voltage, current derivative and initial stored energy.",
+      "status": "Not solved",
+      "priority": false,
+      "repeats_ids": [],
+      "priority_reason": null,
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/07_Capacitors and Inductors.pdf",
+          "pdf_page": 18
+        },
+        {
+          "file": "lecture-slides/08_First-Order Circuits.pdf",
+          "pdf_page": 9
+        }
+      ]
+    },
+    {
+      "id": "20-B2(a-d)",
+      "paper_key": "20",
+      "session": "2020 Dec",
+      "date": "2020-12-18",
+      "question": "B2(a-d)",
+      "pdf_page": 4,
+      "file": "past-papers/exambase_160751.pdf",
+      "workflow_key": "linearop",
+      "workflow": "Linear op-amp gain, summing and difference design",
+      "description": "Design feedback resistance for a weighted non-inverting summer, calculate input and output currents, and check the adjustable input's saturation limit.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "15-Q4"
+      ],
+      "priority_reason": "Derive weighted summation through ideal-input constraints and KCL; include a driven non-inverting input.",
+      "coverage": "Covered; rail-limit checks use the stated exam supplies",
+      "table_row": 1,
+      "repeats_rows": [
+        4
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 5
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 17
+        },
+        {
+          "file": "lecture-slides/05_Operational Amplifiers.pdf",
+          "pdf_page": 19
+        }
+      ]
+    },
+    {
+      "id": "20-B3(a-b)",
+      "paper_key": "20",
+      "session": "2020 Dec",
+      "date": "2020-12-18",
+      "question": "B3(a-b)",
+      "pdf_page": 5,
+      "file": "past-papers/exambase_160751.pdf",
+      "workflow_key": "roots",
+      "workflow": "RLC characteristic roots and damping design",
+      "description": "Choose inductance for specified overdamped roots and for critical damping in the parallel RLC circuit.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "17-Q7(a-d)"
+      ],
+      "priority_reason": "Use characteristic-root and critical-damping relations for a parallel RLC circuit.",
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [
+        2
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 5
+        },
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 11
+        }
+      ]
+    },
+    {
+      "id": "20-B3(c-d)",
+      "paper_key": "20",
+      "session": "2020 Dec",
+      "date": "2020-12-18",
+      "question": "B3(c-d)",
+      "pdf_page": 5,
+      "file": "past-papers/exambase_160751.pdf",
+      "workflow_key": "second",
+      "workflow": "RLC complete natural response",
+      "description": "Derive the parallel-RLC inductor-current equation and solve its natural response from the supplied initial conditions.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "18-Q7(a-d)",
+        "13M-Q6"
+      ],
+      "priority_reason": "Obtain a second-order equation and two initial conditions, then solve for response constants; series/parallel topology differs.",
+      "coverage": "Covered",
+      "table_row": 1,
+      "repeats_rows": [
+        2,
+        3
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 3
+        },
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 9
+        },
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 11
+        },
+        {
+          "file": "lecture-slides/09_Second-Order Circuits.pdf",
+          "pdf_page": 13
+        }
+      ]
+    },
+    {
+      "id": "20-B4(a-d)",
+      "paper_key": "20",
+      "session": "2020 Dec",
+      "date": "2020-12-18",
+      "question": "B4(a-d)",
+      "pdf_page": 6,
+      "file": "past-papers/exambase_160751.pdf",
+      "workflow_key": "thevenin",
+      "workflow": "DC Thevenin and Norton equivalents",
+      "description": "Find Norton current and resistance with a dependent source, draw the equivalent, and calculate maximum load power.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "19-Q4",
+        "16-Q2",
+        "14-Q3"
+      ],
+      "priority_reason": "Terminal equivalent and load matching; this representative adds dependent-source resistance handling.",
+      "coverage": "Covered; maximum-power extensions need supplementary review",
+      "table_row": 1,
+      "repeats_rows": [
+        3,
+        4,
+        6
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 24
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 29
+        }
+      ]
+    },
+    {
+      "id": "20-B5(a-d)",
+      "paper_key": "20",
+      "session": "2020 Dec",
+      "date": "2020-12-18",
+      "question": "B5(a-d)",
+      "pdf_page": 7,
+      "file": "past-papers/exambase_160751.pdf",
+      "workflow_key": "thevenin",
+      "workflow": "DC Thevenin and Norton equivalents",
+      "description": "Find a bridge network's Thevenin equivalent, reconnect the 11-ohm load, then choose a load for maximum power.",
+      "status": "Not solved",
+      "priority": true,
+      "repeats_ids": [
+        "19-Q4",
+        "16-Q2",
+        "15-Q3",
+        "14-Q3",
+        "13D-Q2(b)",
+        "13M-Q3"
+      ],
+      "priority_reason": "Open-circuit/source-resistance calculation followed by load reconnection; topology varies.",
+      "coverage": "Covered; maximum-power extensions need supplementary review",
+      "table_row": 2,
+      "repeats_rows": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "lecture_references": [
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 22
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 24
+        },
+        {
+          "file": "lecture-slides/04_Circuit Theorems.pdf",
+          "pdf_page": 29
+        }
+      ]
+    }
+  ]
+}
