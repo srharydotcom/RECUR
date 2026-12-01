@@ -1,5 +1,11 @@
 # Study Revisor
 
+## Open a revision tracker
+
+[Computer organization · ELEC2441](https://raw.githack.com/srharydotcom/study-revisor/main/trackers/ELEC2441.html) · [Circuit analysis · ELEC2346](https://raw.githack.com/srharydotcom/study-revisor/main/trackers/ELEC2346.html) · [Data structures and algorithms · COMP2119](https://raw.githack.com/srharydotcom/study-revisor/main/trackers/COMP2119.html)
+
+Check **Done** beside a question to update the question and concept counters. Progress is saved in the browser on this device. To open a cited paper or slide, select your local course folder under **Open your paper and slide PDFs**. For offline use, download the repository and open any HTML file in [trackers](trackers/).
+
 Which past question should I try next, and which lecture explains the step I missed?
 
 Study Revisor is a question-first revision library built with Codex for three HKU engineering courses. Browse 262 indexed practice entries across 27 papers. Each guide groups questions by solution method and ranks the methods by the number of distinct papers in which they occur.
